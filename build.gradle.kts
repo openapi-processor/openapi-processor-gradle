@@ -74,6 +74,7 @@ tasks.named<Test>("testInt") {
     systemProperty("PROJECT_DIR", "$projectDir")
 
     dependsOn(":processor-v1:build")
+    dependsOn(":processor-v2:build")
     dependsOn(":processor-one:build")
     dependsOn(":processor-two:build")
 }
